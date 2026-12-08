@@ -144,7 +144,7 @@ func loadConfig() (config, error) {
 	}, nil
 }
 
-var version = "0.7.7"
+var version = "0.7.8"
 
 const fieldManager = "ceph-mgr-endpoint-controller"
 
